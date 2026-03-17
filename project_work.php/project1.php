@@ -1,5 +1,5 @@
 <?php
-
+//Bank related project
 class BankDetails
 {
     static public $bankName = "Bank Asia Limited";
