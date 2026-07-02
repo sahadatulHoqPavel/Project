@@ -7,7 +7,7 @@ class BankDetails
     private $accountNumber;
     private $balance ;
     static private  $numOfAccount = 18095;
-    // private $withdrawAmount;
+    private $withdrawAmount;
     
     public function __construct(string $name)
     {
